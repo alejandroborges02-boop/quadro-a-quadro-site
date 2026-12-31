@@ -3,548 +3,206 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quadro a Quadro (@quadroaquadrotv) — Estúdio Oficial</title>
+  <title>Quadro a Quadro (@quadroaquadrotv) — Links Oficiais</title>
+  <meta name="description" content="Maratonas em Motion-Comic! Mangás coloridos narrados quadro a quadro em português. Assista no YouTube, Instagram e TikTok.">
   <style>
     :root {
       --bg: #0b1220;
-      --card: #151d2e;
-      --card-2: #1c263b;
+      --card: #141d2f;
+      --card-hover: #1b2740;
       --border: rgba(255, 255, 255, 0.1);
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #ff6b00;
-      --tiktok: #fe2c55;
-      --cyan: #25f4ee;
-      --ok: #10b981;
-      --warn: #f59e0b;
-      --err: #ef4444;
+      --accent-2: #ff9500;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at top, #18233a 0%, var(--bg) 55%);
-      color: var(--text);
-      line-height: 1.5;
       min-height: 100vh;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1b2844 0%, var(--bg) 58%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 36px 18px 48px;
     }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 60px; }
-    header {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    .container {
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
     }
-    .brand { display: flex; align-items: center; gap: 14px; }
-    .badge {
-      width: 52px; height: 52px; border-radius: 12px;
-      background: linear-gradient(135deg, #ff6b00, #ff9900);
-      display: grid; place-items: center; font-weight: 900; font-size: 19px; color: #0b1220;
-      letter-spacing: -1px; box-shadow: 0 8px 24px rgba(255,107,0,.28);
-    }
-    h1 { margin: 0; font-size: 1.45rem; color: var(--accent); }
-    .handle { color: var(--muted); font-size: .92rem; }
-    .links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chip {
-      text-decoration: none; color: var(--text); background: var(--card);
-      border: 1px solid var(--border); padding: 7px 13px; border-radius: 999px;
-      font-size: .85rem; font-weight: 600; transition: .15s;
-    }
-    .chip:hover { border-color: var(--accent); color: var(--accent); }
-
-    .grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 24px; }
-    @media (min-width: 820px) { .grid-2 { grid-template-columns: 1.15fr .85fr; } }
-
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
-    }
-    .card h2 { margin: 0 0 6px; font-size: 1.15rem; }
-    .sub { margin: 0 0 16px; color: var(--muted); font-size: .9rem; }
-
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      border: none; border-radius: 10px; padding: 11px 18px; font-weight: 700;
-      font-size: .95rem; cursor: pointer; text-decoration: none; transition: .15s;
-    }
-    .btn:disabled { opacity: .45; cursor: not-allowed; }
-    .btn-tiktok { background: var(--tiktok); color: #fff; }
-    .btn-tiktok:hover:not(:disabled) { filter: brightness(1.08); }
-    .btn-secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
-    .btn-secondary:hover:not(:disabled) { border-color: var(--cyan); color: var(--cyan); }
-
-    .creator-bar {
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
-      gap: 12px; padding: 14px; border-radius: 12px; background: var(--card-2);
-      border: 1px solid rgba(37, 244, 238, 0.25);
-    }
-    .creator-id { display: flex; align-items: center; gap: 12px; }
     .avatar {
-      width: 46px; height: 46px; border-radius: 50%; object-fit: cover;
-      border: 2px solid var(--cyan); background: #0b1220;
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 30px;
+      letter-spacing: -1.5px;
+      color: #0b1220;
+      box-shadow: 0 12px 32px rgba(255, 107, 0, 0.35);
     }
-    .pill-ok {
-      font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-      background: rgba(16,185,129,.18); color: #34d399; border: 1px solid rgba(16,185,129,.35);
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
     }
-    .pill-off {
-      font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-      background: rgba(245,158,11,.16); color: #fbbf24; border: 1px solid rgba(245,158,11,.35);
+    .handle {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-top: 4px;
     }
+    .bio {
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      margin: 12px auto 26px;
+      max-width: 390px;
+    }
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 18px;
+      text-align: left;
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+    }
+    .link-btn:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover);
+      border-color: rgba(255, 107, 0, 0.6);
+    }
+    .link-btn.primary {
+      background: linear-gradient(135deg, #ff6b00, #e55300);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 10px 28px rgba(255, 107, 0, 0.35);
+    }
+    .link-btn.primary:hover {
+      filter: brightness(1.06);
+      background: linear-gradient(135deg, #ff7816, #eb5a04);
+    }
+    .link-btn.primary .desc { color: rgba(255, 255, 255, 0.9); }
+    .ico {
+      font-size: 1.55rem;
+      width: 36px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .title { font-weight: 700; font-size: 1rem; line-height: 1.25; }
+    .desc { color: var(--muted); font-size: 0.83rem; margin-top: 2px; }
 
-    label.field-label { display: block; font-size: .88rem; font-weight: 700; margin: 14px 0 6px; }
-    textarea, select, input[type="file"] {
-      width: 100%; background: #0e1626; color: var(--text); border: 1px solid var(--border);
-      border-radius: 10px; padding: 10px 12px; font-family: inherit; font-size: .92rem;
+    .section-tag {
+      margin: 22px 0 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--muted);
     }
-    textarea { min-height: 92px; resize: vertical; }
-    select:focus, textarea:focus { outline: 2px solid var(--cyan); border-color: transparent; }
-    .counter { text-align: right; font-size: .78rem; color: var(--muted); margin-top: 4px; }
-
-    .check-group { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; }
-    .check-item {
-      display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; cursor: pointer;
-      background: #0e1626; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border);
+    .amz-note {
+      margin-top: 10px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      line-height: 1.4;
     }
-    .check-item.disabled { opacity: .45; cursor: not-allowed; }
-
-    .disclosure-box {
-      margin-top: 14px; padding: 12px 14px; border-radius: 12px;
-      background: #0e1626; border: 1px solid var(--border);
-    }
-    .disclosure-sub { margin-top: 10px; padding-left: 8px; display: none; flex-direction: column; gap: 8px; }
-    .disclosure-sub.open { display: flex; }
-    .disclosure-note { font-size: .82rem; color: #fbbf24; margin-top: 6px; }
-
-    .consent {
-      margin-top: 16px; padding: 12px; border-radius: 10px;
-      background: rgba(37, 244, 238, 0.06); border: 1px solid rgba(37, 244, 238, 0.22);
-      font-size: .85rem; color: #cbd5e1;
-    }
-    .consent a { color: var(--cyan); }
-
-    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-
-    .preview-box {
-      background: #090f1b; border: 1px dashed var(--border); border-radius: 14px;
-      min-height: 360px; display: flex; flex-direction: column; align-items: center;
-      justify-content: center; padding: 14px; text-align: center;
-    }
-    video#previewVideo {
-      width: 100%; max-height: 430px; border-radius: 10px; display: none; background: #000;
-    }
-    .meta-file { font-size: .82rem; color: var(--muted); margin-top: 10px; }
-
-    .status-log {
-      margin-top: 16px; padding: 14px; border-radius: 12px; background: #090f1b;
-      border: 1px solid var(--border); font-size: .88rem; display: none;
-    }
-    .status-log.show { display: block; }
-    .status-log.ok { border-color: rgba(16,185,129,.5); color: #a7f3d0; }
-    .status-log.err { border-color: rgba(239,68,68,.5); color: #fecaca; }
-
     footer {
-      margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--border);
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
-      font-size: .84rem; color: var(--muted);
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
-    footer a { color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <div class="badge">[Q|Q]</div>
-        <div>
-          <h1>Quadro a Quadro</h1>
-          <div class="handle">@quadroaquadrotv • Mangás coloridos narrados quadro a quadro</div>
-        </div>
-      </div>
-      <nav class="links" aria-label="Links oficiais">
-        <a class="chip" href="https://www.youtube.com/@quadroaquadrotv" target="_blank" rel="noopener">YouTube</a>
-        <a class="chip" href="https://www.youtube.com/playlist?list=PLYJHuYZeIfro" target="_blank" rel="noopener">Playlist Dragon Ball</a>
-        <a class="chip" href="https://www.youtube.com/playlist?list=PLVjXrQllcZ_A" target="_blank" rel="noopener">Playlist DB Super</a>
-        <a class="chip" href="https://www.instagram.com/quadroaquadrotv/" target="_blank" rel="noopener">Instagram</a>
-        <a class="chip" href="https://www.tiktok.com/@quadroaquadrotv" target="_blank" rel="noopener">TikTok</a>
-      </nav>
-    </header>
+  <main class="container">
+    <div class="avatar" aria-hidden="true">[Q|Q]</div>
+    <h1>Quadro a Quadro</h1>
+    <div class="handle">@quadroaquadrotv</div>
+    <p class="bio">
+      Maratonas em Motion-Comic! Mangás coloridos narrados quadro a quadro em português, do início ao fim.
+    </p>
 
-    <section class="card" style="margin-top: 22px;" aria-labelledby="tt-auth-title">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
-        <div>
-          <h2 id="tt-auth-title">Estúdio de Publicação TikTok (Content Posting API)</h2>
-          <p class="sub" style="margin-bottom:0;">
-            Conecte sua conta TikTok via <strong>Login Kit</strong> para publicar cortes verticais diretamente ou enviar para a caixa de Rascunhos.
-          </p>
-        </div>
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a id="btnConnectTikTok" class="btn btn-tiktok" href="#">Conectar com TikTok</a>
-          <button id="btnRefreshCreator" class="btn btn-secondary" type="button">Atualizar conta</button>
-        </div>
-      </div>
+    <nav class="stack" aria-label="Links principais">
+      <a class="link-btn primary" href="https://www.youtube.com/@quadroaquadrotv?sub_confirmation=1" target="_blank" rel="noopener">
+        <span class="ico">▶️</span>
+        <span>
+          <div class="title">Assistir no YouTube (@quadroaquadrotv)</div>
+          <div class="desc">Episódios completos em 1080p • Inscreva-se no canal!</div>
+        </span>
+      </a>
 
-      <div id="creatorBar" class="creator-bar" style="margin-top: 16px;">
-        <div class="creator-id">
-          <img id="creatorAvatar" class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%230b1220'/%3E%3Ctext x='24' y='29' text-anchor='middle' fill='%23ff6b00' font-family='sans-serif' font-weight='bold' font-size='14'%3EQQ%3C/text%3E%3C/svg%3E" alt="Avatar do criador">
-          <div>
-            <div style="font-weight:700;" id="creatorName">Nenhuma conta conectada</div>
-            <div style="font-size:.85rem; color:var(--muted);" id="creatorMeta">Clique em "Conectar com TikTok" para autorizar os escopos user.info.basic, video.upload e video.publish.</div>
-          </div>
-        </div>
-        <span id="connPill" class="pill-off">Aguardando login</span>
-      </div>
-    </section>
+      <a class="link-btn" href="https://www.youtube.com/playlist?list=PLYJHuYZeIfro" target="_blank" rel="noopener">
+        <span class="ico">🐉</span>
+        <span>
+          <div class="title">Playlist: Dragon Ball Completo (Clássico + Z)</div>
+          <div class="desc">Maratone a história inteira do Episódio 01 ao 65 em ordem</div>
+        </span>
+      </a>
 
-    <div class="grid grid-2">
-      <section class="card" aria-labelledby="tt-form-title">
-        <h2 id="tt-form-title">Configurar Publicação</h2>
-        <p class="sub">Revise todas as opções abaixo antes de publicar no TikTok.</p>
+      <div class="section-tag">Apoie a Obra Original</div>
 
-        <label class="field-label" for="videoFile">1. Arquivo de vídeo (.mp4)</label>
-        <input id="videoFile" type="file" accept="video/mp4,video/quicktime">
+      <a class="link-btn" href="https://www.amazon.com.br/s?k=manga+dragon+ball+edicao+definitiva+panini&tag=quadroaquad03-20" target="_blank" rel="noopener sponsored">
+        <span class="ico">📚</span>
+        <span>
+          <div class="title">Coleção Mangá Dragon Ball na Amazon (Panini)</div>
+          <div class="desc">Garanta os volumes físicos oficiais e apoie o canal!</div>
+        </span>
+      </a>
 
-        <label class="field-label" for="captionInput">2. Título / Legenda</label>
-        <textarea id="captionInput" maxlength="2200" placeholder="Digite a legenda e hashtags do vídeo..."></textarea>
-        <div class="counter"><span id="charCount">0</span> / 2200</div>
+      <div class="section-tag">Nossas Redes</div>
 
-        <label class="field-label" for="privacySelect">3. Quem pode ver este vídeo (obrigatório)</label>
-        <select id="privacySelect" required>
-          <option value="">-- Selecione a privacidade --</option>
-        </select>
+      <a class="link-btn" href="https://www.instagram.com/quadroaquadrotv/" target="_blank" rel="noopener">
+        <span class="ico">📸</span>
+        <span>
+          <div class="title">Instagram Oficial</div>
+          <div class="desc">Cortes diários e bastidores em @quadroaquadrotv</div>
+        </span>
+      </a>
 
-        <label class="field-label">4. Permitir interações dos usuários</label>
-        <div class="check-group">
-          <label class="check-item" id="lblComment"><input type="checkbox" id="chkComment"> Permitir comentários</label>
-          <label class="check-item" id="lblDuet"><input type="checkbox" id="chkDuet"> Permitir Dueto</label>
-          <label class="check-item" id="lblStitch"><input type="checkbox" id="chkStitch"> Permitir Costura</label>
-        </div>
+      <a class="link-btn" href="https://www.tiktok.com/@quadroaquadrotv" target="_blank" rel="noopener">
+        <span class="ico">🎵</span>
+        <span>
+          <div class="title">TikTok Oficial</div>
+          <div class="desc">As melhores cenas narradas todo dia em @quadroaquadrotv</div>
+        </span>
+      </a>
+    </nav>
 
-        <div class="disclosure-box">
-          <label style="display:flex; align-items:center; gap:10px; font-weight:700; cursor:pointer;">
-            <input type="checkbox" id="chkCommercial">
-            5. Divulgar conteúdo comercial (este vídeo promove marca, produto ou serviço)
-          </label>
-          <div id="disclosureSub" class="disclosure-sub">
-            <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
-              <input type="checkbox" id="chkOwnBrand">
-              <strong>Sua marca</strong> — você está promovendo a si mesmo ou seu próprio negócio.
-            </label>
-            <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
-              <input type="checkbox" id="chkBranded">
-              <strong>Conteúdo de marca</strong> — você está promovendo outra marca ou terceiro.
-            </label>
-            <div id="disclosureNote" class="disclosure-note"></div>
-          </div>
-        </div>
-
-        <div id="consentText" class="consent">
-          Ao publicar, você concorda com a
-          <a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Confirmação de Uso de Música do TikTok</a>.
-        </div>
-
-        <div class="actions">
-          <button id="btnPublishDirect" class="btn btn-tiktok" type="button" disabled>Publicar Direto no TikTok</button>
-          <button id="btnSendInbox" class="btn btn-secondary" type="button" disabled>Enviar para Rascunhos (Inbox)</button>
-        </div>
-
-        <div id="statusLog" class="status-log" role="status" aria-live="polite"></div>
-      </section>
-
-      <aside class="card" aria-labelledby="tt-prev-title">
-        <h2 id="tt-prev-title">Pré-visualização do Vídeo</h2>
-        <p class="sub">Verifique o vídeo antes de enviar para o TikTok.</p>
-        <div class="preview-box">
-          <video id="previewVideo" controls playsinline></video>
-          <div id="previewEmpty" style="color:var(--muted); font-size:.9rem;">
-            Nenhum vídeo selecionado.<br>Escolha um corte .mp4 ao lado para visualizar aqui.
-          </div>
-          <div id="fileMeta" class="meta-file"></div>
-        </div>
-      </aside>
-    </div>
+    <p class="amz-note">
+      Como Associado Amazon, o canal Quadro a Quadro recebe uma pequena comissão por compras qualificadas — sem nenhum custo adicional para você.
+    </p>
 
     <footer>
-      <div>Contato oficial: <a href="mailto:contato.quadroaquadrotv@gmail.com">contato.quadroaquadrotv@gmail.com</a></div>
+      <div>Contato comercial: <a href="mailto:contato.quadroaquadrotv@gmail.com">contato.quadroaquadrotv@gmail.com</a></div>
       <div>
-        <a href="privacidade.html">Política de Privacidade</a> &nbsp;|&nbsp;
+        <a href="privacidade.html">Política de Privacidade</a> &nbsp;•&nbsp;
         <a href="termos.html">Termos de Serviço</a>
       </div>
     </footer>
-  </div>
-
-  <script>
-    const BRIDGE = "http://127.0.0.1:8765";
-    const CLIENT_KEY = "sbaw4p9jpysfdq6ki7";
-    const REDIRECT_URI = "https://alejandroborges02-boop.github.io/quadro-a-quadro-site/";
-    const OAUTH_URL =
-      "https://www.tiktok.com/v2/auth/authorize/" +
-      "?client_key=" + encodeURIComponent(CLIENT_KEY) +
-      "&scope=" + encodeURIComponent("user.info.basic,video.upload,video.publish") +
-      "&response_type=code" +
-      "&redirect_uri=" + encodeURIComponent(REDIRECT_URI) +
-      "&state=quadro_a_quadro_studio";
-
-    document.getElementById("btnConnectTikTok").href = OAUTH_URL;
-
-    const PRIVACY_LABELS = {
-      PUBLIC_TO_EVERYONE: "Todos (Público)",
-      MUTUAL_FOLLOW_FRIENDS: "Amigos (Seguidores mútuos)",
-      FOLLOWER_OF_CREATOR: "Seguidores",
-      SELF_ONLY: "Somente eu (Privado)"
-    };
-
-    let state = {
-      connected: false,
-      creator: null,
-      file: null,
-      durationSec: 0
-    };
-
-    const els = {
-      creatorAvatar: document.getElementById("creatorAvatar"),
-      creatorName: document.getElementById("creatorName"),
-      creatorMeta: document.getElementById("creatorMeta"),
-      connPill: document.getElementById("connPill"),
-      videoFile: document.getElementById("videoFile"),
-      previewVideo: document.getElementById("previewVideo"),
-      previewEmpty: document.getElementById("previewEmpty"),
-      fileMeta: document.getElementById("fileMeta"),
-      captionInput: document.getElementById("captionInput"),
-      charCount: document.getElementById("charCount"),
-      privacySelect: document.getElementById("privacySelect"),
-      chkComment: document.getElementById("chkComment"),
-      chkDuet: document.getElementById("chkDuet"),
-      chkStitch: document.getElementById("chkStitch"),
-      lblComment: document.getElementById("lblComment"),
-      lblDuet: document.getElementById("lblDuet"),
-      lblStitch: document.getElementById("lblStitch"),
-      chkCommercial: document.getElementById("chkCommercial"),
-      disclosureSub: document.getElementById("disclosureSub"),
-      chkOwnBrand: document.getElementById("chkOwnBrand"),
-      chkBranded: document.getElementById("chkBranded"),
-      disclosureNote: document.getElementById("disclosureNote"),
-      consentText: document.getElementById("consentText"),
-      btnPublishDirect: document.getElementById("btnPublishDirect"),
-      btnSendInbox: document.getElementById("btnSendInbox"),
-      statusLog: document.getElementById("statusLog")
-    };
-
-    function setLog(msg, cls = "") {
-      els.statusLog.textContent = msg;
-      els.statusLog.className = "status-log show " + cls;
-    }
-
-    function applyCreatorInfo(data) {
-      state.connected = true;
-      state.creator = data.creator || {};
-      const c = state.creator;
-      const u = data.user || {};
-      if (c.creator_avatar_url) els.creatorAvatar.src = c.creator_avatar_url;
-      els.creatorName.textContent = (c.creator_nickname || u.display_name || "Quadro a Quadro") + (c.creator_username ? " (@" + c.creator_username + ")" : "");
-      els.creatorMeta.textContent = "Conectado via TikTok Login Kit • Duração máxima permitida: " + (c.max_video_post_duration_sec || 600) + "s";
-      els.connPill.textContent = "Conectado";
-      els.connPill.className = "pill-ok";
-
-      // Popula privacidade SEM opcao pre-selecionada (exigencia UX TikTok)
-      const opts = c.privacy_level_options || ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"];
-      els.privacySelect.innerHTML = '<option value="">-- Selecione a privacidade --</option>';
-      for (const code of opts) {
-        const o = document.createElement("option");
-        o.value = code;
-        o.textContent = PRIVACY_LABELS[code] || code;
-        els.privacySelect.appendChild(o);
-      }
-
-      // Interacoes desmarcadas por padrao e respeitando configuracoes da conta
-      const setInteract = (chk, lbl, disabled) => {
-        chk.checked = false;
-        chk.disabled = Boolean(disabled);
-        lbl.classList.toggle("disabled", Boolean(disabled));
-      };
-      setInteract(els.chkComment, els.lblComment, c.comment_disabled);
-      setInteract(els.chkDuet, els.lblDuet, c.duet_disabled);
-      setInteract(els.chkStitch, els.lblStitch, c.stitch_disabled);
-      updateButtons();
-    }
-
-    function updateDisclosureUI() {
-      const on = els.chkCommercial.checked;
-      els.disclosureSub.classList.toggle("open", on);
-      if (!on) {
-        els.chkOwnBrand.checked = false;
-        els.chkBranded.checked = false;
-      }
-      const own = els.chkOwnBrand.checked;
-      const branded = els.chkBranded.checked;
-
-      // Regra oficial TikTok: Branded Content nao pode ser SELF_ONLY
-      const selfOpt = Array.from(els.privacySelect.options).find(o => o.value === "SELF_ONLY");
-      if (selfOpt) {
-        selfOpt.disabled = branded;
-        if (branded && els.privacySelect.value === "SELF_ONLY") {
-          els.privacySelect.value = "";
-        }
-      }
-
-      if (on && !own && !branded) {
-        els.disclosureNote.textContent = "Selecione pelo menos uma opção acima ('Sua marca' ou 'Conteúdo de marca') para publicar.";
-      } else if (branded) {
-        els.disclosureNote.textContent = "Seu vídeo será rotulado como 'Parceria paga' (não pode ser privado).";
-      } else if (own) {
-        els.disclosureNote.textContent = "Seu vídeo será rotulado como 'Conteúdo promocional'.";
-      } else {
-        els.disclosureNote.textContent = "";
-      }
-
-      if (branded) {
-        els.consentText.innerHTML =
-          'Ao publicar, você concorda com a <a href="https://www.tiktok.com/legal/page/global/bc-policy/en" target="_blank" rel="noopener">Política de Conteúdo de Marca</a> e a <a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Confirmação de Uso de Música do TikTok</a>.';
-      } else {
-        els.consentText.innerHTML =
-          'Ao publicar, você concorda com a <a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Confirmação de Uso de Música do TikTok</a>.';
-      }
-      updateButtons();
-    }
-
-    function updateButtons() {
-      const hasFile = Boolean(state.file);
-      const maxDur = (state.creator && state.creator.max_video_post_duration_sec) || 3600;
-      const durOk = !state.durationSec || state.durationSec <= maxDur;
-      const privacyOk = Boolean(els.privacySelect.value);
-      const commercialOk = !els.chkCommercial.checked || els.chkOwnBrand.checked || els.chkBranded.checked;
-
-      els.btnSendInbox.disabled = !(state.connected && hasFile && durOk);
-      els.btnPublishDirect.disabled = !(state.connected && hasFile && durOk && privacyOk && commercialOk);
-    }
-
-    els.captionInput.addEventListener("input", () => {
-      els.charCount.textContent = String(els.captionInput.value.length);
-    });
-    els.privacySelect.addEventListener("change", updateButtons);
-    els.chkCommercial.addEventListener("change", updateDisclosureUI);
-    els.chkOwnBrand.addEventListener("change", updateDisclosureUI);
-    els.chkBranded.addEventListener("change", updateDisclosureUI);
-
-    els.videoFile.addEventListener("change", () => {
-      const f = els.videoFile.files && els.videoFile.files[0];
-      state.file = f || null;
-      state.durationSec = 0;
-      if (!f) {
-        els.previewVideo.style.display = "none";
-        els.previewEmpty.style.display = "block";
-        els.fileMeta.textContent = "";
-        updateButtons();
-        return;
-      }
-      const url = URL.createObjectURL(f);
-      els.previewVideo.src = url;
-      els.previewVideo.style.display = "block";
-      els.previewEmpty.style.display = "none";
-      els.previewVideo.onloadedmetadata = () => {
-        state.durationSec = Math.round(els.previewVideo.duration || 0);
-        const mb = (f.size / (1024 * 1024)).toFixed(1);
-        els.fileMeta.textContent = `${f.name} • ${mb} MB • ${state.durationSec}s`;
-        updateButtons();
-      };
-      if (!els.captionInput.value.trim()) {
-        els.captionInput.value = "BULMA ATIROU NO GOKU NO 1º CAPÍTULO?! #dragonball #manga #quadroaquadro";
-        els.charCount.textContent = String(els.captionInput.value.length);
-      }
-      updateButtons();
-    });
-
-    async function pollStatus(publishId, modeLabel) {
-      for (let i = 0; i < 30; i++) {
-        await new Promise(r => setTimeout(r, 2000));
-        const resp = await fetch(`${BRIDGE}/api/publish/status?publish_id=${encodeURIComponent(publishId)}`);
-        const j = await resp.json();
-        const st = (j.data && j.data.status) || "PROCESSING";
-        if (st === "PUBLISH_COMPLETE") {
-          setLog(`✅ Publicação concluída (${modeLabel})! publish_id=${publishId}. Seu vídeo foi enviado para o TikTok e pode levar alguns minutos para aparecer no perfil.`, "ok");
-          return;
-        }
-        if (st === "SEND_TO_USER_INBOX") {
-          setLog(`✅ Enviado para a Caixa de Entrada (Rascunhos) do TikTok! publish_id=${publishId}. Abra o app TikTok no celular para revisar e publicar.`, "ok");
-          return;
-        }
-        if (st === "FAILED") {
-          const reason = (j.data && j.data.fail_reason) || JSON.stringify(j);
-          setLog(`❌ Falha no processamento TikTok: ${reason}`, "err");
-          return;
-        }
-        setLog(`⏳ Processando no TikTok (${st})... publish_id=${publishId}`);
-      }
-    }
-
-    async function sendVideo(mode) {
-      if (!state.file) return;
-      els.btnPublishDirect.disabled = true;
-      els.btnSendInbox.disabled = true;
-      setLog(`⬆️ Enviando ${state.file.name} para a TikTok Content Posting API (${mode === "direct" ? "Postagem Direta" : "Rascunhos/Inbox"})...`);
-      try {
-        const meta = {
-          title: els.captionInput.value.trim(),
-          privacy_level: els.privacySelect.value,
-          disable_comment: !els.chkComment.checked,
-          disable_duet: !els.chkDuet.checked,
-          disable_stitch: !els.chkStitch.checked,
-          brand_organic_toggle: els.chkCommercial.checked && els.chkOwnBrand.checked,
-          brand_content_toggle: els.chkCommercial.checked && els.chkBranded.checked
-        };
-        const metaB64 = btoa(unescape(encodeURIComponent(JSON.stringify(meta))));
-        const ep = mode === "direct" ? "/api/publish/direct" : "/api/publish/inbox";
-        const resp = await fetch(BRIDGE + ep, {
-          method: "POST",
-          headers: {
-            "Content-Type": "video/mp4",
-            "X-TikTok-Meta": metaB64
-          },
-          body: state.file
-        });
-        const j = await resp.json();
-        if (!resp.ok || !j.publish_id) {
-          throw new Error(j.error || JSON.stringify(j));
-        }
-        setLog(`✅ Upload concluído! Aguardando confirmação da API TikTok (publish_id=${j.publish_id})...`);
-        await pollStatus(j.publish_id, mode === "direct" ? "Postagem Direta" : "Rascunhos/Inbox");
-      } catch (err) {
-        setLog("❌ Erro ao enviar: " + err.message, "err");
-      } finally {
-        updateButtons();
-      }
-    }
-
-    els.btnPublishDirect.addEventListener("click", () => sendVideo("direct"));
-    els.btnSendInbox.addEventListener("click", () => sendVideo("inbox"));
-
-    async function checkBridge(oauthCode) {
-      try {
-        if (oauthCode) {
-          setLog("🔐 Trocando código OAuth do TikTok Login Kit pelo token de acesso...");
-          const resp = await fetch(BRIDGE + "/api/oauth/exchange", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ code: oauthCode })
-          });
-          const j = await resp.json();
-          if (!resp.ok || !j.ok) throw new Error(j.error || "Falha ao autenticar no TikTok");
-          history.replaceState({}, document.title, REDIRECT_URI);
-          applyCreatorInfo(j);
-          setLog("✅ Conta TikTok conectada via Login Kit! Agora selecione um vídeo e configure as opções.", "ok");
-          return;
-        }
-        const resp = await fetch(BRIDGE + "/api/status");
-        const j = await resp.json();
-        if (j.connected) {
-          applyCreatorInfo(j);
-        }
-      } catch (err) {
-        els.creatorMeta.textContent = "Conecte sua conta clicando em 'Conectar com TikTok' (ponte local do estúdio inativa ou aguardando login).";
-      }
-    }
-
-    document.getElementById("btnRefreshCreator").addEventListener("click", () => checkBridge(null));
-    const params = new URLSearchParams(window.location.search);
-    checkBridge(params.get("code"));
-  </script>
+  </main>
 </body>
 </html>
